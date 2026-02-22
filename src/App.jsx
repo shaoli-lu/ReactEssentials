@@ -1,8 +1,8 @@
-import Header from '../components/Header/Header.jsx';
+import Header from './components/Header/Header.jsx';
 import { useState } from 'react';
-import Section from '../components/Section.jsx';
-import CoreConcepts from '../components/CoreConcepts.jsx';
-import Examples from '../components/Examples.jsx';
+import Section from './components/Section.jsx';
+import CoreConcepts from './components/CoreConcepts.jsx';
+import Examples from './components/Examples.jsx';
 
 function App() {
   const [tabContent, setTabContent] = useState('');

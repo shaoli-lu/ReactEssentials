@@ -1,5 +1,5 @@
 import TabButton from './TabButton.jsx';
-import { EXAMPLES } from '../src/data.js';
+import { EXAMPLES } from '../data.js';
 
 export default function Examples({ onSelect, tabContent }) {
   return (

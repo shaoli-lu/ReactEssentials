@@ -1,4 +1,4 @@
-import reactImg from '../../src/assets/react-core-concepts.png';
+import logo from '../../assets/react-core-concepts.png';
 import './Header.css';
 const reactDescriptions = ['Fundamental', 'Crucial', 'Core'];
 function genRandomInt(max) {
@@ -9,7 +9,7 @@ export default function Header() {
   const desc = reactDescriptions[genRandomInt(reactDescriptions.length - 1)];
   return (
     <header>
-      <img src={reactImg} alt="Stylized atom" />
+      <img src={logo} alt="Stylized atom" />
       <h1>React Essentials</h1>
       <p>
         {desc} React concepts you will need for almost any app you are
